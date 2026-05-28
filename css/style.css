@@ -1,0 +1,199 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    background-color: #EBEBEB;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOPO */
+.topo{
+    background-color: #21272B;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 80px;
+}
+
+/* LOGO */
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 50px;
+}
+
+.logo h1{
+    color: #1BB4E8;
+    font-size: 30px;
+}
+
+.logo p{
+    color: white;
+    font-size: 22px;
+}
+
+/* MENU */
+.menu{
+    display: flex;
+    gap: 25px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu .ativo{
+    color: #1BB4E8;
+}
+
+/* BANNER */
+.banner{
+    position: relative;
+}
+
+.banner img{
+    width: 100%;
+    display: block;
+}
+
+/* TEXTO SOBRE IMAGEM */
+.texto-banner{
+    background-color: rgba(26, 50, 67, 0.9);
+
+    width: 450px;
+
+    position: absolute;
+    right: 80px;
+    bottom: 60px;
+
+    padding: 30px;
+}
+
+.texto-banner h2{
+    color: white;
+    font-size: 34px;
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+/* TELEFONE */
+.telefone{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.telefone img{
+    width: 40px;
+}
+
+.telefone p{
+    color: white;
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.telefone span{
+    color: #C6B07F;
+}
+
+/* CONTEÚDO */
+.conteudo{
+    width: 90%;
+    margin: 30px auto;
+
+    display: flex;
+    gap: 30px;
+}
+
+/* CAIXAS */
+.caixa{
+    flex: 1;
+}
+
+/* TÍTULOS */
+.titulo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 15px;
+}
+
+.titulo img{
+    width: 35px;
+}
+
+.titulo h3{
+    color: white;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.azul{
+    background-color: #1BB4E8;
+}
+
+.marrom{
+    background-color: #C6B07F;
+}
+
+/* TEXOS */
+.caixa h2{
+    margin: 20px 0;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.caixa p{
+    font-size: 18px;
+    line-height: 30px;
+    text-align: justify;
+}
+
+/* IMAGEM GRANDE */
+.imagem-grande{
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* GALERIA */
+.galeria{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.galeria img{
+    width: 100%;
+}
+
+/* RODAPÉ */
+footer{
+    background-color: #DCDCDC;
+
+    padding: 30px 80px;
+    margin-top: 40px;
+}
+
+footer p{
+    font-size: 18px;
+}
